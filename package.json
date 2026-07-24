@@ -35,6 +35,6 @@
     "razzle-plugin-mdx": "4.0.2",
     "razzle-plugin-postcss": "^2.2.4",
     "webpack": "^5.26.3",
-    "webpack-dev-server": "^3.11.2"
+    "webpack-dev-server": "^5.2.6"
   }
 }
